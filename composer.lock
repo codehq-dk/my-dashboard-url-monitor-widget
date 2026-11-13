@@ -102,16 +102,16 @@
     "packages-dev": [
         {
             "name": "codehq-dk/my-dashboard-widget-tester",
-            "version": "1.0.2",
+            "version": "1.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/codehq-dk/my-dashboard-widget-tester.git",
-                "reference": "2f2b3feb0643fcae8c4caba36b7641d935444233"
+                "reference": "888c3300dd54d169a82e7ffaf9526de00f543bc6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-widget-tester/zipball/2f2b3feb0643fcae8c4caba36b7641d935444233",
-                "reference": "2f2b3feb0643fcae8c4caba36b7641d935444233",
+                "url": "https://api.github.com/repos/codehq-dk/my-dashboard-widget-tester/zipball/888c3300dd54d169a82e7ffaf9526de00f543bc6",
+                "reference": "888c3300dd54d169a82e7ffaf9526de00f543bc6",
                 "shasum": ""
             },
             "require": {
@@ -145,9 +145,9 @@
             "description": "Mydashboard widget tester for development of new widgets",
             "support": {
                 "issues": "https://github.com/codehq-dk/my-dashboard-widget-tester/issues",
-                "source": "https://github.com/codehq-dk/my-dashboard-widget-tester/tree/1.0.2"
+                "source": "https://github.com/codehq-dk/my-dashboard-widget-tester/tree/1.0.3"
             },
-            "time": "2026-11-12T19:36:41+00:00"
+            "time": "2026-11-13T22:34:31+00:00"
         },
         {
             "name": "dflydev/dot-access-data",
