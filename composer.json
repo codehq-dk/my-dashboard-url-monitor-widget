@@ -1,0 +1,23 @@
+{
+    "name": "codehq-dk/my-dashboard-url-monitor-widget",
+    "description": "Url monitor widget to be used in the CodeHq-dk Mydashboard project",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "CodeHqDk\\MyDashboard\\UrlMonitorWidget\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Jesper Østergaard Jensen"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "codehq-dk/my-dashboard-interfaces": "^1.0"
+    },
+    "require-dev": {
+        "codehq-dk/my-dashboard-widget-tester": "^1.0"
+    }
+}
