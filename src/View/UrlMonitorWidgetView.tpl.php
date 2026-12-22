@@ -2,13 +2,14 @@
 
 declare(strict_types=1);
 
+use CodeHqDk\MyDashboard\UrlMonitorWidget\UrlMonitorWidgetType;
 use CodeHqDk\MyDashboard\UrlMonitorWidget\View\UrlMonitorWidgetView;
 
 /** @var UrlMonitorWidgetView $view */
 ?>
 <div class="widget-type-url-monitor fade-container">
     <div class="widget-header">
-        <img class="widget-header__logo" src="/images/widget-type/url-monitor-widget.svg" alt="logo">
+        <img class="widget-header__logo" src="/assets/widgets/<?= UrlMonitorWidgetType::getTypeId() ?>/icon/url-monitor-widget.svg" alt="logo">
         <span class="widget-header__title">Status kl. <?= date('H:i:s');?></span>
         <div class="widget-header__description"></div>
     </div>

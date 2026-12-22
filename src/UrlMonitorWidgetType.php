@@ -30,4 +30,9 @@ class UrlMonitorWidgetType implements WidgetType
     {
         return false;
     }
+
+    public function getPromotionHtml(): string
+    {
+        return 'Widget til at give et overblik over om dine web-sites er oppe at køre';
+    }
 }

@@ -1,0 +1,11 @@
+{
+  "typescript/Widgets/UrlMonitorWidget.ts": {
+    "file": "widgets/url-monitor/js/url-monitor-widget.C9MZFHZa.js",
+    "name": "url-monitor-widget",
+    "src": "typescript/Widgets/UrlMonitorWidget.ts",
+    "isEntry": true,
+    "css": [
+      "widgets/url-monitor/css/url-monitor-widget.G9QYdYJR.css"
+    ]
+  }
+}
