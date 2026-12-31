@@ -15,7 +15,7 @@
     ],
     "minimum-stability": "stable",
     "require": {
-        "codehq-dk/my-dashboard-interfaces": "^3.0"
+        "codehq-dk/my-dashboard-interfaces": "^4.0"
     },
     "require-dev": {
         "codehq-dk/my-dashboard-widget-tester": "^1.0"
